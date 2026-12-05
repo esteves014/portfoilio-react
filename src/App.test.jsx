@@ -21,7 +21,7 @@ test('shows the minimum structure required by the TG regulation', () => {
   expect(screen.getByText('Vitor Miguel da Silva Esteves')).toBeInTheDocument();
   expect(screen.getByAltText(/logo da fatec lins/i)).toBeInTheDocument();
   expect(screen.getByRole('link', { name: /^fatec/i })).toHaveAttribute('href', 'https://www.fateclins.edu.br');
-  expect(screen.getByRole('link', { name: /^curriculum/i })).toHaveAttribute('href', '/archives/vitor_esteves_cv.pdf');
+  expect(screen.getByRole('link', { name: /^curriculum/i })).toHaveAttribute('href', `${import.meta.env.BASE_URL}archives/vitor_esteves_cv.pdf`);
   [1, 2, 3, 4, 5, 6].forEach((semester) => {
     expect(screen.getByRole('heading', { name: new RegExp(`${semester}º semestre`) })).toBeInTheDocument();
   });

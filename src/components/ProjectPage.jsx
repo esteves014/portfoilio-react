@@ -2,6 +2,7 @@ import React from 'react'
 import SkillTags from './SkillTags'
 import { ProjectThumb } from './SectionProject'
 import projects from './../data/Projects.json'
+import { asset } from '../utils/asset'
 
 const ProjectPage = ({ slug }) => {
     const pages = projects.filter(p => p.semester)
@@ -86,7 +87,7 @@ const ProjectPage = ({ slug }) => {
                         <div className="project-gallery">
                             {project.gallery.map(item => (
                                 <figure key={item.src}>
-                                    <img src={item.src} alt={item.caption || project.name} loading="lazy" />
+                                    <img src={asset(item.src)} alt={item.caption || project.name} loading="lazy" />
                                     {item.caption && <figcaption>{item.caption}</figcaption>}
                                 </figure>
                             ))}

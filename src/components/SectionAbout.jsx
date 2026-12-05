@@ -1,4 +1,5 @@
 import { forwardRef } from 'react';
+import { asset } from '../utils/asset'
 import SectionTitle from './SectionTitle'
 import qualifications from './../data/Qualifications.json'
 import projects from './../data/Projects.json'
@@ -50,7 +51,7 @@ const SectionAbout = forwardRef((props, ref) => {
                         ))}
                     </div>
 
-                    <a href="/archives/vitor_esteves_cv.pdf" className='btn-download text-white text-decoration-none px-5 py-2 d-inline-flex align-items-center gap-2' download="vitor_esteves_cv.pdf">
+                    <a href={asset('archives/vitor_esteves_cv.pdf')} className='btn-download text-white text-decoration-none px-5 py-2 d-inline-flex align-items-center gap-2' download="vitor_esteves_cv.pdf">
                         Baixar CV <i className="bi bi-cloud-arrow-down fs-5"></i>
                     </a>
                 </div>

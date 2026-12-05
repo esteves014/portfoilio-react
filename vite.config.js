@@ -3,6 +3,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/~1920832411004/',
   plugins: [react()],
   test: {
     environment: 'jsdom',

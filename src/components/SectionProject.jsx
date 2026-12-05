@@ -2,6 +2,7 @@ import React, { forwardRef } from 'react'
 import SectionTitle from './SectionTitle'
 import SkillTags from './SkillTags'
 import projects from './../data/Projects.json'
+import { asset } from '../utils/asset'
 
 const semesterProjects = projects.filter(project => project.semester).sort((a, b) => a.semester - b.semester)
 const otherProjects = projects.filter(project => !project.semester)
@@ -10,9 +11,9 @@ export const ProjectThumb = ({ project }) => (
     project.img ? (
         <img
             alt={`Projeto ${project.name}`}
-            src={project.img}
+            src={asset(project.img)}
             className='project-thumb'
-            onError={(e) => { e.target.onerror = null; e.target.src = '/img/logo/vitor.png' }}
+            onError={(e) => { e.target.onerror = null; e.target.src = asset('img/logo/vitor.png') }}
         />
     ) : (
         <div className='project-thumb-empty' role="img" aria-label={`Sem imagem de ${project.name}`}>

@@ -1,4 +1,5 @@
 import { forwardRef, useEffect } from 'react';
+import { asset } from '../utils/asset'
 import socials from './../data/Socials.json'
 
 const SectionHome = forwardRef(({ onViewProjects, onScrollDown }, ref) => {
@@ -59,7 +60,7 @@ const SectionHome = forwardRef(({ onViewProjects, onScrollDown }, ref) => {
 
             <div className="home-content text-center position-relative">
                 <a href="https://www.fateclins.edu.br" target="_blank" rel="noopener noreferrer" className="home-fatec" title="Site da Fatec Lins">
-                    <img src="/img/logo/fatec-lins.png" alt="Logo da Fatec Lins - Faculdade de Tecnologia de Lins Prof. Antonio Seabra" width="96" height="64" />
+                    <img src={asset('img/logo/fatec-lins.png')} alt="Logo da Fatec Lins - Faculdade de Tecnologia de Lins Prof. Antonio Seabra" width="96" height="64" />
                 </a>
 
                 <span className="home-badge">
@@ -67,11 +68,10 @@ const SectionHome = forwardRef(({ onViewProjects, onScrollDown }, ref) => {
                 </span>
 
                 <h1 className="home-title">
-                    Olá, eu sou <span className="span-home">Vitor Miguel</span>
+                    Olá, eu sou <span className="span-home">[Vitor Miguel]</span>
                 </h1>
 
                 <p className="home-fullname">
-                    Vitor Miguel da Silva Esteves
                     <span>Tecnologia em Sistemas para Internet · Fatec Lins</span>
                 </p>
 
@@ -84,7 +84,7 @@ const SectionHome = forwardRef(({ onViewProjects, onScrollDown }, ref) => {
                     <button type="button" className="btn-gradient" onClick={onViewProjects}>
                         Ver projetos <i className="bi bi-arrow-right ms-1"></i>
                     </button>
-                    <a href="/archives/vitor_esteves_cv.pdf" download="vitor_esteves_cv.pdf" className="btn btn-outline text-white">
+                    <a href={asset('archives/vitor_esteves_cv.pdf')} download="vitor_esteves_cv.pdf" className="btn btn-outline text-white">
                         <i className="bi bi-cloud-arrow-down me-1"></i> Baixar CV
                     </a>
                 </div>

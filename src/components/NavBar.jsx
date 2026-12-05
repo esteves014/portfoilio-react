@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from 'react'
+import { asset } from '../utils/asset'
 
 const FATEC_URL = 'https://www.fateclins.edu.br'
-const CV_URL = '/archives/vitor_esteves_cv.pdf'
+const CV_URL = asset('archives/vitor_esteves_cv.pdf')
 
 const links = [
     { key: 'home', label: 'Início' },
@@ -114,7 +115,7 @@ const NavBar = ({ scrollToSection, homeRef, aboutRef, qualifyRef, habilityRef, p
                         </ul>
 
                         <a
-                            href="/archives/vitor_esteves_cv.pdf"
+                            href={CV_URL}
                             download="vitor_esteves_cv.pdf"
                             className="btn-gradient nav-cta d-lg-none"
                             onClick={() => setOpen(false)}
